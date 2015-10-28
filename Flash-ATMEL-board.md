@@ -1,4 +1,4 @@
-First time setup steps
+#First time setup steps
 
 Fix NBoot...
 
@@ -20,7 +20,7 @@ cd NBoot
 sudo ./N
 Serial Console
 
-#Connect the serial port adapter
+Connect the serial port adapter
 Configure your terminal app for /dev/ttyUSB0 and no flow control
 Open the terminal app
 If you just flashed a new image, reset the board to load the new image
