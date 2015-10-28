@@ -1,21 +1,31 @@
-Introduction
+# Introduction
 The firmware development environment is built around a set of virtual machines. Each developer needs to create, and configure, a new set of virtual machines. It's a lot of steps, but this page will guide you through it.
 
-Host Machine
+### Host Machine
 
 Make sure that you've run Software Update at least once.
+
 Install git: xcode-select --install
+
 Generate an SSH key: ssh-keygen
+
 Give the public key to GitHub
+
 cat ~/ssh/id_rsa.pub | pbcopy
+
 GitHub | Settings | SSH Keys, Add SSH Key, paste it
+
 mkdir ~/sproutling
+
 cd sproutling
+
 git clone git@github.com:Sproutling/buildroot-sproutling.git
 git clone git@github.com:Sproutling/sproutling-firmware.git
 git clone git@github.com:Sproutling/sproutling-linux.git
 git clone git@github.com:Sproutling/sproutling-tools.git
-Virtual Machines
+
+
+### Virtual Machines
 
 There are three different development environments that cover the full range of chips used in the product: Ubuntu 12.04, Ubuntu 14.02, and Windows 7. Because all of our development machines are running OS X, you'll need to set up guest images for each of the development environments. There are several virtualization environments that will work, and you can choose the one you like, but for this guide we'll be using VirtualBox (because it's free).
 
@@ -26,7 +36,7 @@ Ubuntu
 
 While you're waiting for the images to download (it'll take awhile)...
 
-Launch VirtualBox
+### Launch VirtualBox
 Create a new machine
 Give the new machine a name. Something like 'Ubuntu 12.04'
 Set the type to 'Ubuntu, 32bit'
